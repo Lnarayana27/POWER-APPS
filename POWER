@@ -1,5 +1,34 @@
 1.....WHAT IS COMPONENT ---------------------------
-A **component in Microsoft Power Apps is a reusable group of controls that can be used 
-across multiple screens to maintain consistency and reduce duplicate development.
-------------------------------------------------
-2....
+      A **component in Microsoft Power Apps is a reusable group of controls that can be used 
+      across multiple screens to maintain consistency and reduce duplicate development.
+      ------------------------------------------------
+
+
+
+
+2...... what are collection in power apps-------------
+
+      -------------Collections in Power Apps are temporary data storage tables used to store and manipulate data locally within the app.
+
+        1. Collect
+              Collect is used to add records to a collection or data source without removing the existing records.
+
+        2. Clear
+              Clear is used to remove all records from a collection, but it does not delete the collection itself.
+
+        3. ClearCollect
+              ClearCollect first clears all records from a collection and then adds new records to it in a single function.
+
+      ✅ Simple way to remember (interview tip):
+
+      Collect → Add records
+
+      Clear → Remove all records
+
+      ClearCollect → Remove old records + Add new records..............
+
+
+
+
+
+3.....
